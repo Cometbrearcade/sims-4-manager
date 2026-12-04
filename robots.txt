@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cometbrearcade.github.io/sims-4-manager/sitemap.xml
