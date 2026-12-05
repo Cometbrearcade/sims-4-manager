@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://cometbrearcade.github.io/sims-4-manager/"><img src="assets/hero.svg" alt="Sims 4 Manager panel preview" width="920"></a>
+<a href="https://cometbrearcade.github.io/sims-4-manager/"><img src="assets/hero.svg" alt="Sims 4 Manager preview banner" width="920"></a>
 </div>
 
 ## Purpose
@@ -75,34 +75,24 @@ Single-player and offline only, and that is not a limitation of the build so muc
 ## Asked often
 
 <details>
-<summary>Does the Sims 4 Manager change my save files on its own?</summary>
+<summary>Which Sims 4 Manager version does this work with?</summary>
 
-Only when you confirm a move. Scans are read-only, and the organizer asks before it relocates a slot; restore points record the state beforehand so you can step back. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+The panel is not wired into the Sims 4 Manager binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>How does the conflict report decide two mods clash?</summary>
+<summary>Will Sims 4 Manager online protection notice Sims 4 Manager?</summary>
 
-It compares the gameplay values each package overrides and flags pairs that write to the same value. The report shows both folders so you can pick the version you want to keep.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Sims 4 Manager files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Will duplicates always be safe to remove?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-Two copies of the same package usually are, but check the report first: one copy may sit in a folder tied to a specific save, and removing it changes what that household loads.
+Everything lives in a data folder next to Sims 4 Manager itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>What counts as an outdated mod?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-The check compares the version and edit date recorded for each package against the game build you have installed, then lists anything older, so you can look up updates from the original creators.
-</details>
-<details>
-<summary>Can I undo a save folder cleanup?</summary>
-
-Yes, up to the last restore point. It keeps the previous layout of your save slots and the mod list from that moment, and rolling back returns both without needing to re-download anything.
-</details>
-<details>
-<summary>Does it work with mods from every source?</summary>
-
-It reads standard package files wherever they sit under your mods folder, including subfolders several levels deep. Content stored in other formats is listed but not inspected. The panel keeps its own notes beside the app, so the original game files stay unchanged. The answer stays on the same screen.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Not affiliated
